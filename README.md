@@ -35,7 +35,6 @@ and write about it. Currently exploring bug bounty — not for the money, for th
 - 🏅 17 badges · consistent learning streak
 - 🚩 PicoCTF — **81+ challenges solved**
 - 🏁 Member of **ExploitSyndicate** CTF team
-- 🐛 Bug bounty hunting — starting post-exams
 
 ---
 
@@ -50,6 +49,6 @@ and write about it. Currently exploring bug bounty — not for the money, for th
 
 ### ⚡ Fun Facts
 
-- 🍥 Huge **Naruto** fan (explains the alias)
+- 🍥 Huge **Naruto** fan
 - 🎧 Music fuels the long sessions
 - 🏁 ExploitSyndicate CTF team member
